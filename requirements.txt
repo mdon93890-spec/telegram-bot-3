@@ -1,0 +1,2 @@
+python-telegram-bot>=22,<23
+pymongo[srv]>=4.6,<5
